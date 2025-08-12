@@ -96,17 +96,7 @@ if (isset($_GET['remove'])) {
             <p class="mb-0">$393.00</p>
           </div>
           <div class="d-grid mt-4">
-            <button type="button" class="btn btn-dark btn-ecomm py-3 px-5">Place Order</button>
-              <script>
-                document.addEventListener('DOMContentLoaded', function() {
-                  var btn = document.querySelector('.btn-ecomm.py-3.px-5');
-                  if (btn) {
-                    btn.addEventListener('click', function() {
-                      alert('You have successfully purchased the product.');
-                    });
-                  }
-                });
-              </script>
+            <a href="order.php" class="btn btn-dark btn-ecomm py-3 px-5">Place Order</a>
           </div>
         </div>
       </div>
