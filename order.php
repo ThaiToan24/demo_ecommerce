@@ -39,17 +39,17 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         // Xóa giỏ hàng
         unset($_SESSION['cart']);
 
-        // Chuyển hướng đến trang cảm ơn
-        header('Location: order_success.php');
+        // Chuyển hướng về trang chủ sau khi đặt hàng thành công
+        header('Location: index.php');
         exit;
     } else {
-        $error = "Vui lòng nhập đầy đủ thông tin!";
+        $error = "Please enter complete information!";
     }
 }
 ?>
 
 <div class="container py-5">
-    <h2 class="fw-bold mb-4">Order Payment</h2>
+    <h2 class="fw-bold mb-4";>Order Payment</h2>
     <?php if (!empty($error)): ?>
         <div class="alert alert-danger"><?= htmlspecialchars($error) ?></div>
     <?php endif; ?>
@@ -65,7 +65,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     <input type="text" name="customer_phone" class="form-control" required>
                 </div>
                 <div class="mb-3">
-                    <label class="form-label">Địa chỉ</label>
+                    <label class="form-label">Address</label>
                     <input type="text" name="customer_address" class="form-control" required>
                 </div>
                 <button type="submit" class="btn btn-success px-5">Order Confirmation</button>
@@ -86,7 +86,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     <?php endforeach; ?>
                 </ul>
                 <div class="card-footer fw-bold">
-                    Tổng tiền: 
+                    Total amount: 
                     <?php
                         $total = 0;
                         foreach ($cart as $item) {
