@@ -126,13 +126,15 @@ if (isset($_GET['remove'])) {
 
 </div>
 </section>
-<!--start product details-->
+<!--start prodtryuhiytuuct details-->
 
 
 
 
 </div>
+<!--end page content--><!--end page content-->
 <!--end page content-->
+
 
 <?php include 'footer.php'; ?>
 </div>
